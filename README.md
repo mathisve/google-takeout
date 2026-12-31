@@ -8,6 +8,10 @@ For each zip (in sorted order):
 2. Merge staging into `Takeout/` using renames only — no second copy, instant on the same volume.
 3. Delete the zip only after extraction and merge both succeeded.
 
+## Requirements
+
+Python 3.10+ — no third-party packages (standard library only), so there is no `requirements.txt` to install.
+
 ## Usage
 
 ```bash
