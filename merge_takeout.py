@@ -13,7 +13,7 @@ Shows live progress (overall + current zip) and an ETA based on bytes/sec.
 
 Usage:
     python3 merge_takeout.py                 # uses the folder containing this script
-    python3 merge_takeout.py --dir /Volumes/mathis/GoogleTakeout
+    python3 merge_takeout.py --dir ~/GoogleTakeout
     python3 merge_takeout.py --keep-zips     # do not delete the zips
 
 Safe to interrupt (Ctrl+C) and re-run: the current zip is only deleted

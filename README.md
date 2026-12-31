@@ -15,7 +15,7 @@ Python 3.10+ — no third-party packages (standard library only), so there is no
 ## Usage
 
 ```bash
-python3 merge_takeout.py --dir /Volumes/mathis/GoogleTakeout
+python3 merge_takeout.py --dir ~/GoogleTakeout
 ```
 
 - `--dir` defaults to the folder containing the script.
@@ -28,7 +28,7 @@ Progress shows overall + per-zip percentage, bytes done, speed, elapsed time and
 `nohup` + `caffeinate` + auto-retry loop: keeps the Mac awake on AC power and resumes automatically after a NAS disconnect or sleep, until all zips are merged.
 
 ```bash
-cd /Volumes/mathis/GoogleTakeout
+cd ~/GoogleTakeout
 nohup bash -c '
 while true; do
   caffeinate -i python3 merge_takeout.py >> merge.log 2>&1
